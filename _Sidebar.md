@@ -1,6 +1,6 @@
 **Wiki**
 
-[Home]
+[Home](https://github.com/najiib49/Waitlist/wiki)
 
 **Project Information**
 
