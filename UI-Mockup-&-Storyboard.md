@@ -1,4 +1,7 @@
 ### Table of Contents
+1. Login
+
+2. Add a customer
 
 
 
