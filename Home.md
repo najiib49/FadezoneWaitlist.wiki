@@ -14,3 +14,4 @@ Create something I can be proud of and can take the weight off someone's shoulde
 
 
 ### Other Information
+[Coding Convention](https://github.com/ribot/android-guidelines/blob/master/project_and_code_guidelines.md)
